@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --white: #FFFFFF;
+    --black: #0f0f0f;
+    box-sizing: border-box;
+}
+/* Fin importations des fonts */
+/* Début du code */
+
+* {
+    box-sizing: inherit;
+}
+
+html {
+    font-family: Roboto, Verdana, Geneva, Tahoma, sans-serif;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+/* Début du Header */
+
+#mainHeader {
+    height: auto;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo {
+    width: 50px;
+}
+
+#mainNav ul {
+    display: none;
+}
+
+#menuToggle {
+    height: 40px;
+    width: 40px;
+    background-color: transparent;
+    border: none;
+}
+
+/* Fin du header */
+
+/*------------------------------------------------------------------------------*/
+
+/* Projet */
+main ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 0px 25px;
+}
+
+ul img {
+    width: 100%;
+    box-shadow: 6px 6px 24px rgba(0, 0, 0, 0.25);
+    margin-bottom: 12px;
+}
+
+/* Fin de section */
+
+/*------------------------------------------------------------------------------*/
+
+/* Footer */
+
+#mainFooter {
+    padding: 6px 0px;
+}
+
+.copyright {
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*------------------------------------------------------------------------------*/
+
+/* Début du responsive */
+
+@media screen and (min-width: 768px) {
+    #logo {
+        width: 70px;
+    }
+    
+    #menuToggle {
+        display: none;
+    }
+
+    #mainNav ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 30px;
+    }
+
+    #mainNav a{
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px 30px;
+    border: 3px solid transparent;
+    border-radius: 50px;
+    }
+
+    #mainNav a:hover{
+    border-color: var(--black);
+    border-radius: 50px;
+    }
+    
+    /* Fin Header */
+
+    /*----------*/
+
+    /* début projets */
+
+    /* Fin projets */
+
+}
+
+@media screen and (min-width: 1024px) {
+    main ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 10px 100px;
+    }
+
+    ul img {
+    width: 100%;
+    box-shadow: 6px 6px 24px rgba(0, 0, 0, 0.25);
+    margin-bottom: 12px;
+    transition: .2s linear;
+    }
+
+    ul img:hover {
+        opacity: 0.7;
+    }
+}
+
+@media screen and (min-width: 1240px) {
+    main ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    padding: 10px 100px;
+    }
+}

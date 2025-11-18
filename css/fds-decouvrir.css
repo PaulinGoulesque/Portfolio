@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --white: #FFFFFF;
+    --black: #0f0f0f;
+    box-sizing: border-box;
+}
+/* Fin importations des fonts */
+/* Début du code */
+
+* {
+    box-sizing: inherit;
+}
+
+html {
+    font-family: Roboto, Verdana, Geneva, Tahoma, sans-serif;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+/* Début du Header */
+
+#mainHeader {
+    height: auto;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo {
+    width: 50px;
+}
+
+#mainNav ul {
+    display: none;
+}
+
+#menuToggle {
+    height: 40px;
+    width: 40px;
+    background-color: transparent;
+    border: none;
+}
+
+/* Fin du header */
+
+/*------------------------------------------------------------------------------*/
+
+/* Qui je suis */
+
+.Descriptif {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px 25px;
+}
+
+h1 {
+    font-size: 18px;
+    font-weight: normal;
+}
+
+p {
+    font-size: 18px;
+}
+
+/* Fin de section */
+
+/*------------------------------------------------------------------------------*/
+
+/* Outils maitrisés */
+
+.outils {
+    background-color: rgba(144, 200, 224, 0.5);
+    padding: 12px 20px 4px 20px;
+    width: 100%;
+}
+
+h2 {
+    text-align: center;
+}
+
+.outils ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 0px;
+}
+
+li {
+    text-align: center;
+    vertical-align: middle;
+}
+
+li img {
+    height: 80%;
+}
+
+/* Fin de section */
+
+/*------------------------------------------------------------------------------*/
+
+/* CV */
+
+.CV img {
+    width: 100%;
+    padding: 16px;
+}
+
+/* Fin de CV */
+
+/*------------------------------------------------------------------------------*/
+
+/* Footer */
+
+#mainFooter {
+    padding: 6px 0px;
+}
+
+.copyright {
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Début du responsive */
+
+@media screen and (min-width: 768px) {
+    #logo {
+        width: 70px;
+    }
+    
+    #menuToggle {
+        display: none;
+    }
+
+    #mainNav ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 30px;
+    }
+
+    #mainNav a{
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px 30px;
+    border: 3px solid transparent;
+    border-radius: 50px;
+    }
+
+    #mainNav a:hover{
+    border-color: var(--black);
+    border-radius: 50px;
+    }
+
+    /* Fin Header */
+
+    /* début qui suis je */
+
+    .Descriptif {
+    display: flex;
+    flex-direction: row;
+    align-items:normal;
+    padding: 0px 80px;
+    gap: 60px;
+    }
+
+    .photoDeProfil img {
+        position: sticky ;
+        top: 0;
+        padding: 20px 0px;
+    }
+
+    /* Fin qui suis je */
+
+    /* début outils maitrisé */
+
+    .outils {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .outils ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    padding: 0px;
+    row-gap: 16px;
+    }
+
+    /* fin outils maitrisés */
+
+    /* CV */
+
+    .CV {
+    display: flex;
+    justify-content: center;
+    }
+    
+    .CV img {
+    width: 60%;
+    padding: 16px;
+    }
+
+    /* Fin de CV */
+}
